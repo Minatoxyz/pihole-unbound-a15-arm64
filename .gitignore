@@ -1,0 +1,15 @@
+# Build artifacts (Magisk module zip)
+*.zip
+build/
+dist/
+out/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Logs and temp
+*.log
+*.tmp

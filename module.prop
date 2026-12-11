@@ -1,0 +1,6 @@
+id=pihole_unbound_a15
+name=Pi-hole + Unbound (Android 15 ARM64)
+version=v1.5
+versionCode=6
+author=Minatoxyz
+description=Pi-hole :53/:8080 + Unbound 127.0.0.1#5335 (DNSSEC)
